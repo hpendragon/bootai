@@ -1,0 +1,2 @@
+#calculator/pkg/morelorem.txt
+lorem ipsum dolor sit amet
